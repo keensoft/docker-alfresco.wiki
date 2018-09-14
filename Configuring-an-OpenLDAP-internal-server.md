@@ -34,7 +34,9 @@ Following instructions describe how to configure a new OpenLDAP service and PHPL
             - internal
 ```
 
-OpenLDAPAdmin will be available by default at `http://localhost:8080`, but it can be configured to be used in other port or context.
+This configuration includes sample values for LDAP configuration properties `LDAP_DOMAIN`, `LDAP_BASE_DN` and `LDAP_ADMIN_PASSWORD`. They should be changed to fit your naming requirements.
+
+OpenLDAPAdmin will be available by default at `http://localhost:8080`, but it can be configured to be used in other port or context in `proxy` service.
 
 2. Add configuration properties for LDAP Authentication at [alfresco-global.properties](https://github.com/keensoft/docker-alfresco/blob/master/volumes/config/alfresco-global.properties)
 
