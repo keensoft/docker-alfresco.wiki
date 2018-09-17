@@ -4,3 +4,5 @@
 
 [[Running the service behind an SSL Proxy]]
 
+[[Using MariaDB instead of PostgreSQL as database]]
+
