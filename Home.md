@@ -6,3 +6,4 @@
 
 [[Using MariaDB instead of PostgreSQL as database]]
 
+[[Configuring AOS Module (SharePoint protocol)]]
