@@ -3,6 +3,11 @@ Following instructions describe how to configure AOS Module to **Sharepoint Prot
 1. Add installation instructions to alfresco [Dockerfile](https://github.com/keensoft/docker-alfresco/blob/master/alfresco/Dockerfile)
 
 ```
+# Install wget
+RUN yum -y update && \
+ yum -y install wget && \
+ yum clean
+
 # Install AOS
 RUN set -x \
         && mkdir /tmp/aos \
