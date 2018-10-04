@@ -6,6 +6,7 @@ Following instructions describe how to configure AOS Module to **Sharepoint Prot
 # Install wget
 RUN yum -y update && \
  yum -y install wget && \
+ yum -y install unzip && \
  yum clean all
 
 # Install AOS
