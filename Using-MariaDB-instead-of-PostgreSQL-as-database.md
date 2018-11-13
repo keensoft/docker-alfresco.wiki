@@ -16,7 +16,7 @@ Following instructions describe how to configure MariaDB instead of PostgreSQL a
         - MYSQL_PASSWORD=alfresco
       networks:
         - internal
-      command: [mysqld, --character-set-server=utf8mb4, --collation-server=utf8mb4_unicode_ci, --wait_timeout=28800]
+      command: [mysqld, --character-set-server=utf8, --collation-server=utf8_bin, --wait_timeout=28800]
 ```
 
 2. Modify database connection properties in `alfresco` service in [docker-compose.yml](https://github.com/keensoft/docker-alfresco/blob/master/docker-compose.yml) 
