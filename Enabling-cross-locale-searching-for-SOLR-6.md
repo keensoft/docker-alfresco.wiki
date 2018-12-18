@@ -49,3 +49,12 @@ $ rm -rf data/solr-data/
 ```
 $ docker-compose up --build
 ```
+
+**Note** Alternatively you can mount your `shared.properties` file using a Docker Compose volume mapping for `solr6` service.
+
+```
+        volumes:
+            - ./volumes/config/solr/shared.properties:/opt/alfresco-search-services/solrhome/conf/shared.properties
+````
+
+So you don't need to create a shell, but you are still overwriting an Alfresco resource (`shared.properties`)
